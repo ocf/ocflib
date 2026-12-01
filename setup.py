@@ -5,7 +5,7 @@ try:
     with open('.version') as f:
         VERSION = f.readline().strip()
 except IOError:
-    VERSION = '2026.06.09'
+    VERSION = '2026.12.01'
 
 setup(
     name='ocflib',

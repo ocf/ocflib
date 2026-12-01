@@ -70,7 +70,7 @@ in
 
 buildPythonPackage {
   pname = "ocflib";
-  version = "2026-06-09";
+  version = "2026.12.01";
   format = "pyproject";
   disabled = pythonOlder "3.7";
   src = ./.;
